@@ -4,6 +4,8 @@
 
 [<img src=http://jackmontgomery.io/assets/projects/django-7b0949c4267b39c703eb362b25465899.png>](Django)
 
+[<img src=http://4.bp.blogspot.com/-ch05HV-yMAo/T_2jHV-_33I/AAAAAAAABpY/WKtjuIBfWM0/s1600/jquery-logo-official.jpg>](jQuery)
+
 [<img src=http://c758482.r82.cf2.rackcdn.com/sublime_text_icon_2181.png>](Sublime Text 3)
 
 [<img src=http://upload.wikimedia.org/wikipedia/commons/8/87/Vagrant.png>](Vagrant)
