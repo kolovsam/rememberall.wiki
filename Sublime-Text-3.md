@@ -1,4 +1,4 @@
-**How I set up my sublime:**
+**How I set up my [sublime](http://www.sublimetext.com/):**
 
 1. Enable vintage mode (remove it ignored packages) and [remap the escape key](http://scotch.io/quick-tips/sublime/how-to-remap-escape-in-sublime-text-3s-vintage-mode)
 2. Install [Package Control](https://sublime.wbond.net/installation)
