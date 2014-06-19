@@ -1,5 +1,3 @@
-[<img src=http://c758482.r82.cf2.rackcdn.com/sublime_text_icon_2181.png>](Home)
-
 **How I set up my [sublime](http://www.sublimetext.com/):**
 
 1. Enable vintage mode (remove it ignored packages) and [remap the escape key](http://scotch.io/quick-tips/sublime/how-to-remap-escape-in-sublime-text-3s-vintage-mode)
