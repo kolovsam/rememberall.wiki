@@ -1,13 +1,13 @@
 **How I set up my sublime:**
 
 1. Enable vintage mode (remove it ignored packages) and [remap the escape key](http://scotch.io/quick-tips/sublime/how-to-remap-escape-in-sublime-text-3s-vintage-mode)
-2. Install Package Control
+2. Install [Package Control](https://sublime.wbond.net/installation)
 3. Use package control to install:
-    * Git
-    * GitGutter
+    * [Git](https://sublime.wbond.net/packages/Git)
+    * [GitGutter](https://sublime.wbond.net/packages/GitGutter)
     * [Emmet](http://scotch.io/bar-talk/write-html-crazy-fast-with-emmet-an-interactive-guide)
-    * ColorSublime
-    * PlainNotes/PlainTasks
+    * [ColorSublime](http://colorsublime.com/)
+    * [PlainNotes](https://sublime.wbond.net/packages/PlainNotes)/[PlainTasks](https://sublime.wbond.net/packages/PlainTasks)
  
 [KeyBoard Shortcuts](http://scotch.io/bar-talk/sublime-text-keyboard-shortcuts)
 
