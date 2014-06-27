@@ -19,4 +19,5 @@ git reset
 git commit --amend
 ```
 ***
+Flowchart to get you out of a git mess...click to enlarge
 [<img src=http://justinhileman.info/article/git-pretty/git-pretty.png>](http://justinhileman.info/article/git-pretty/git-pretty.png)
