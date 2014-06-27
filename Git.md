@@ -12,3 +12,8 @@ git commit —amend —reset-author
 rm .git/index
 git reset
 ```
+
+[**Edit Incorrect Commit Message:**](http://stackoverflow.com/questions/179123/edit-an-incorrect-commit-message-in-git)
+```
+git commit --amend
+```
