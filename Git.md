@@ -1,5 +1,7 @@
-###[Git Book](http://git-scm.com/book)
-
+[**Git Book**](http://git-scm.com/book) <br>
+[**Git for Beginners: Definitive Practical Guide**](http://stackoverflow.com/questions/315911/git-for-beginners-the-definitive-practical-guide) <br>
+[**Git Visual Cheatsheet**](http://www.ndpsoftware.com/git-cheatsheet.html)
+***
 [**Changing Commit Author:**](http://stackoverflow.com/questions/10946893/git-name-and-email-address-configuration)
 ```
 git config —global user.name "Your Name"
