@@ -19,4 +19,4 @@ git reset
 git commit --amend
 ```
 ***
-![](http://justinhileman.info/article/git-pretty/git-pretty.png)
+[<img src=http://justinhileman.info/article/git-pretty/git-pretty.png>](http://justinhileman.info/article/git-pretty/git-pretty.png)
