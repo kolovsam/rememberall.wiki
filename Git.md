@@ -8,7 +8,6 @@ git config —global user.name "Your Name"
 git config —global user.email you@example.com
 git commit —amend —reset-author
 ```
-
 [**Fix Corrupt Git Index:**](http://makandracards.com/makandra/5899-how-to-fix-a-corrupt-git-index)
 ```
 rm .git/index
@@ -19,3 +18,5 @@ git reset
 ```
 git commit --amend
 ```
+***
+![](http://justinhileman.info/article/git-pretty/git-pretty.png)
