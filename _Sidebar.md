@@ -1,6 +1,6 @@
 [Home](Home)
 
-[<img src=http://openclassroom.stanford.edu/MainFolder/courses/IntroToAlgorithms/cs161logo.png>](Algorithms)
+[<img src=http://openclassroom.stanford.edu/MainFolder/courses/IntroToAlgorithms/cs161logo.png style="width: 50px; height=50px;>](Algorithms)
 
 [<img src=http://www.paulsodimu.co.uk/bootstrap3.png>](Bootstrap)
 
