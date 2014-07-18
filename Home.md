@@ -11,3 +11,5 @@ scp your_username@remotehost.edu:foobar.txt /some/local/directory
 ```
 scp foobar.txt your_username@remotehost.edu:/some/remote/directory
 ```
+
+**How [Unix File Permissions](http://mason.gmu.edu/~montecin/UNIXpermiss.htm) Work**
